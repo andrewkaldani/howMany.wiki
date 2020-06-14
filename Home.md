@@ -1,1 +1,5 @@
-Welcome to the howMany wiki!![](![picture](img/howMany.png))
+![](howManytest.png)
+
+
+
+Welcome to the howMany wiki!
